@@ -3,7 +3,7 @@ class Solution:
 
         n = len(nums)
         total_sum = n * (n + 1) // 2
-        inputsum = sum(nums)
+        actual_sum = sum(nums)
 
-        missing_element = total_sum - inputsum
+        missing_element = total_sum - actual_sum
         return missing_element
