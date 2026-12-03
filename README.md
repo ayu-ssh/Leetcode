@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Dev-Ash01/Leetcode/tree/master/0268-missing-number) |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/Dev-Ash01/Leetcode/tree/master/1461-check-if-a-string-contains-all-binary-codes-of-size-k) |
 | [1980-find-unique-binary-string](https://github.com/Dev-Ash01/Leetcode/tree/master/1980-find-unique-binary-string) |
 | [3713-longest-balanced-substring-i](https://github.com/Dev-Ash01/Leetcode/tree/master/3713-longest-balanced-substring-i) |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Dev-Ash01/Leetcode/tree/master/0067-add-binary) |
+| [0268-missing-number](https://github.com/Dev-Ash01/Leetcode/tree/master/0268-missing-number) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Dev-Ash01/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Dev-Ash01/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1680-concatenation-of-consecutive-binary-numbers](https://github.com/Dev-Ash01/Leetcode/tree/master/1680-concatenation-of-consecutive-binary-numbers) |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0067-add-binary](https://github.com/Dev-Ash01/Leetcode/tree/master/0067-add-binary) |
 | [0190-reverse-bits](https://github.com/Dev-Ash01/Leetcode/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/Dev-Ash01/Leetcode/tree/master/0268-missing-number) |
 | [0401-binary-watch](https://github.com/Dev-Ash01/Leetcode/tree/master/0401-binary-watch) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/Dev-Ash01/Leetcode/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Dev-Ash01/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -84,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Dev-Ash01/Leetcode/tree/master/0268-missing-number) |
 | [0761-special-binary-string](https://github.com/Dev-Ash01/Leetcode/tree/master/0761-special-binary-string) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Dev-Ash01/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
 ## Rolling Hash
@@ -110,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-Ash01/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Dev-Ash01/Leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Dev-Ash01/Leetcode/tree/master/0283-move-zeroes) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Dev-Ash01/Leetcode/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/Dev-Ash01/Leetcode/tree/master/1356-sort-integers-by-the-number-of-1-bits) |
@@ -146,4 +151,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Dev-Ash01/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Dev-Ash01/Leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
